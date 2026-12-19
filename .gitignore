@@ -1,0 +1,13 @@
+# Submission zip bundle (kept local for direct Udacity upload)
+*.zip
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
